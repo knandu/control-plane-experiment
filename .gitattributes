@@ -1,0 +1,2 @@
+# Exclude test and experiment infrastructure from language statistics.
+tests/** linguist-detectable=false
